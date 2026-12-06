@@ -1,0 +1,166 @@
+{
+  "trecho": "avaliacao",
+  "video": "videos/original/0bfacc_0.mp4",
+  "intervalo": [
+    678,
+    749
+  ],
+  "fps": 25.0,
+  "total_quadros_video": 750,
+  "ultralytics_version": "8.4.227",
+  "tracker": "configs/bytetrack_futebol.yaml",
+  "parametros": {
+    "imgsz": 1280,
+    "conf_raw": 0.12,
+    "use_ball_roi": true
+  },
+  "bola": {
+    "detectadas": 68,
+    "detectadas_via_roi": 67,
+    "detectadas_via_full": 1,
+    "interpoladas": 0,
+    "quadros_interpolados": [],
+    "perdidas": 4,
+    "quadros_perdidos": [
+      678,
+      679,
+      680,
+      681
+    ],
+    "falsos_positivos_filtrados": 2
+  },
+  "pessoas_fora_gramado_filtradas": 950,
+  "passe": {
+    "clipe": "0bfacc_0.mp4 (avaliacao: 678-749)",
+    "id_passador": 4,
+    "id_recebedor": 10,
+    "quadro_saida": 683,
+    "quadro_recepcao": 744,
+    "duracao_segundos": 2.44,
+    "resultado": "CONCLUIDO"
+  },
+  "justificativa_passe": "Passe identificado por proximidade pe-bola, afastamento pos-chute e primeiro contato do recebedor.",
+  "pose": {
+    "perna_chute": "esquerda",
+    "quadro_preparacao": 679,
+    "quadro_chute": 683,
+    "quadro_finalizacao": 686,
+    "quadros_com_pontos_ocultos": {},
+    "distancia_tornozelo_bola": {
+      "682": 21.26,
+      "683": 23.03,
+      "684": 26.79,
+      "685": 30.24,
+      "686": 35.08,
+      "687": 39.09,
+      "688": 43.25,
+      "689": 46.08,
+      "690": 51.91,
+      "691": 55.54,
+      "692": 63.44,
+      "693": 67.09
+    },
+    "angulo_joelho": {
+      "678": 173.28541313586717,
+      "679": 167.13040599179632,
+      "680": 177.04566989932795,
+      "681": 170.44404618997902,
+      "682": 172.62137446772485,
+      "683": 176.92954765170785,
+      "684": 178.90165759661548,
+      "685": 179.98491817131145,
+      "686": 179.6778049103087,
+      "687": 178.20109102450584,
+      "688": 177.78811662331012,
+      "689": 177.9625601926095,
+      "690": 178.20709848172226,
+      "691": 178.78240488122285,
+      "692": 178.7520804749986,
+      "693": 177.56297111044887
+    }
+  },
+  "segmentacao_comparacao": {
+    "quadro": 683,
+    "id_jogador": 4,
+    "area_bbox_px": 1197,
+    "pixels_mascara_px": 973,
+    "percentual_jogador_na_bbox": 81.3,
+    "percentual_fundo_na_bbox": 18.7
+  },
+  "quadros_profundidade": [
+    [
+      "saida",
+      683
+    ],
+    [
+      "trajeto",
+      713
+    ],
+    [
+      "recepcao",
+      744
+    ]
+  ],
+  "profundidade": [
+    {
+      "quadro": 683,
+      "momento": "saida",
+      "id_jogador": 4,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.814,
+      "profundidade_mediana": 9.239,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 683,
+      "momento": "saida",
+      "id_jogador": 10,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.823,
+      "profundidade_mediana": 7.103,
+      "mais_proximo_camera": "Sim"
+    },
+    {
+      "quadro": 713,
+      "momento": "trajeto",
+      "id_jogador": 4,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.776,
+      "profundidade_mediana": 8.755,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 713,
+      "momento": "trajeto",
+      "id_jogador": 10,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.739,
+      "profundidade_mediana": 6.352,
+      "mais_proximo_camera": "Sim"
+    },
+    {
+      "quadro": 744,
+      "momento": "recepcao",
+      "id_jogador": 4,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.852,
+      "profundidade_mediana": 8.213,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 744,
+      "momento": "recepcao",
+      "id_jogador": 10,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.91,
+      "profundidade_mediana": 5.793,
+      "mais_proximo_camera": "Sim"
+    }
+  ]
+}

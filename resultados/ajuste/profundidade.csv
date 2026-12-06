@@ -1,0 +1,7 @@
+﻿quadro,momento,id_jogador,papel,metodo_regiao,iou_mascara,profundidade_mediana,mais_proximo_camera
+180,saida,2,passador,mascara,0.652,6.663,Nao
+180,saida,7,recebedor,mascara,0.837,5.936,Sim
+195,trajeto,2,passador,mascara,0.883,6.598,Nao
+195,trajeto,7,recebedor,mascara,0.834,6.246,Sim
+210,recepcao,2,passador,mascara,0.805,6.336,Nao
+210,recepcao,7,recebedor,mascara,0.882,6.118,Sim

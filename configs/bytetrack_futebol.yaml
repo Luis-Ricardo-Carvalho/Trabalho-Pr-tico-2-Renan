@@ -1,0 +1,11 @@
+# Configuracao do rastreador ByteTrack ajustada para futebol
+# Baseada no bytetrack.yaml padrao do Ultralytics com buffer estendido
+# para reduzir trocas de ID em oclusoes curtas entre atletas.
+
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.10
+new_track_thresh: 0.25
+track_buffer: 45
+match_thresh: 0.85
+fuse_score: True

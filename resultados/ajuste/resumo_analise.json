@@ -1,0 +1,188 @@
+{
+  "trecho": "ajuste",
+  "video": "videos/original/0bfacc_0.mp4",
+  "intervalo": [
+    158,
+    235
+  ],
+  "fps": 25.0,
+  "total_quadros_video": 750,
+  "ultralytics_version": "8.4.227",
+  "tracker": "configs/bytetrack_futebol.yaml",
+  "parametros": {
+    "imgsz": 1280,
+    "conf_raw": 0.12,
+    "use_ball_roi": true
+  },
+  "bola": {
+    "detectadas": 66,
+    "detectadas_via_roi": 65,
+    "detectadas_via_full": 1,
+    "interpoladas": 12,
+    "quadros_interpolados": [
+      169,
+      170,
+      171,
+      172,
+      181,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212
+    ],
+    "perdidas": 0,
+    "quadros_perdidos": [],
+    "falsos_positivos_filtrados": 1
+  },
+  "pessoas_fora_gramado_filtradas": 1157,
+  "passe": {
+    "clipe": "0bfacc_0.mp4 (ajuste: 158-235)",
+    "id_passador": 2,
+    "id_recebedor": 7,
+    "quadro_saida": 180,
+    "quadro_recepcao": 210,
+    "duracao_segundos": 1.2,
+    "resultado": "CONCLUIDO"
+  },
+  "justificativa_passe": "Passe identificado por proximidade pe-bola, afastamento pos-chute e primeiro contato do recebedor (com apoio de interpolacao na janela critica).",
+  "pose": {
+    "perna_chute": "esquerda",
+    "quadro_preparacao": 175,
+    "quadro_chute": 180,
+    "quadro_finalizacao": 183,
+    "quadros_com_pontos_ocultos": {},
+    "distancia_tornozelo_bola": {
+      "170": 3.75,
+      "171": 3.99,
+      "172": 5.53,
+      "173": 9.4,
+      "174": 10.62,
+      "175": 12.39,
+      "176": 12.21,
+      "177": 15.47,
+      "178": 15.23,
+      "179": 13.47,
+      "180": 16.86,
+      "181": 35.17,
+      "182": 38.28,
+      "183": 49.72,
+      "184": 64.16,
+      "185": 81.88,
+      "186": 99.17,
+      "187": 115.39,
+      "188": 137.08,
+      "189": 151.69,
+      "190": 167.25
+    },
+    "angulo_joelho": {
+      "170": 152.09738845721574,
+      "171": 157.3474968183434,
+      "172": 161.8345027831886,
+      "173": 160.03382461172959,
+      "174": 157.37319248118501,
+      "175": 149.16340428443365,
+      "176": 162.693488761632,
+      "177": 162.68610012471652,
+      "178": 153.9815132254072,
+      "179": 159.832192712187,
+      "180": 155.38457281705186,
+      "181": 153.9924513506894,
+      "182": 171.46494486231356,
+      "183": 175.10840920084092,
+      "184": 167.75062583631964,
+      "185": 157.75822148727653,
+      "186": 170.10590193784375,
+      "187": 168.7040883320554,
+      "188": 168.92349890631039,
+      "189": 173.50377314562607,
+      "190": 175.26850096806362
+    }
+  },
+  "segmentacao_comparacao": {
+    "quadro": 180,
+    "id_jogador": 2,
+    "area_bbox_px": 2135,
+    "pixels_mascara_px": 989,
+    "percentual_jogador_na_bbox": 46.3,
+    "percentual_fundo_na_bbox": 53.7
+  },
+  "quadros_profundidade": [
+    [
+      "saida",
+      180
+    ],
+    [
+      "trajeto",
+      195
+    ],
+    [
+      "recepcao",
+      210
+    ]
+  ],
+  "profundidade": [
+    {
+      "quadro": 180,
+      "momento": "saida",
+      "id_jogador": 2,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.652,
+      "profundidade_mediana": 6.663,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 180,
+      "momento": "saida",
+      "id_jogador": 7,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.837,
+      "profundidade_mediana": 5.936,
+      "mais_proximo_camera": "Sim"
+    },
+    {
+      "quadro": 195,
+      "momento": "trajeto",
+      "id_jogador": 2,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.883,
+      "profundidade_mediana": 6.598,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 195,
+      "momento": "trajeto",
+      "id_jogador": 7,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.834,
+      "profundidade_mediana": 6.246,
+      "mais_proximo_camera": "Sim"
+    },
+    {
+      "quadro": 210,
+      "momento": "recepcao",
+      "id_jogador": 2,
+      "papel": "passador",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.805,
+      "profundidade_mediana": 6.336,
+      "mais_proximo_camera": "Nao"
+    },
+    {
+      "quadro": 210,
+      "momento": "recepcao",
+      "id_jogador": 7,
+      "papel": "recebedor",
+      "metodo_regiao": "mascara",
+      "iou_mascara": 0.882,
+      "profundidade_mediana": 6.118,
+      "mais_proximo_camera": "Sim"
+    }
+  ]
+}
